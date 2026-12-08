@@ -137,6 +137,11 @@ export default function Footer() {
                   The Wellness Journal
                 </Link>
               </li>
+              <li>
+                <Link href="/payment-plans" className="hover:text-primary">
+                  Payment Plans
+                </Link>
+              </li>
             </ul>
           </div>
 

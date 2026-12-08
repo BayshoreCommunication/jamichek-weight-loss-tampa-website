@@ -24,6 +24,7 @@ const FALLBACK_STATIC_ROUTES = [
   "/meet-the-team",
   "/our-purpose",
   "/our-services",
+  "/payment-plans",
   "/peptides",
   "/regenerative-medicine",
   "/skincare",
