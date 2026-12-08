@@ -50,6 +50,9 @@ import HowNutritionalCounselingFitsIntoAMedicalWeightLossProgram, {
 import HowToPrepareForYourMedicalWeightLossAppointmentInTampa, {
   howToPrepareForYourMedicalWeightLossAppointmentInTampaMeta,
 } from "@/components/static-blogs/blogs/how-to-prepare-for-your-medical-weight-loss-appointment-in-tampa";
+import MedicalWeightLossForLongTermHealthAndWhyFollowUpCareMatters, {
+  medicalWeightLossForLongTermHealthAndWhyFollowUpCareMattersMeta,
+} from "@/components/static-blogs/blogs/medical-weight-loss-for-long-term-health-and-why-follow-up-care-matters";
 
 export type StaticBlogMeta = {
   title: string;
@@ -145,5 +148,9 @@ export const staticBlogs: StaticBlogEntry[] = [
   {
     meta: howToPrepareForYourMedicalWeightLossAppointmentInTampaMeta,
     Component: HowToPrepareForYourMedicalWeightLossAppointmentInTampa,
+  },
+  {
+    meta: medicalWeightLossForLongTermHealthAndWhyFollowUpCareMattersMeta,
+    Component: MedicalWeightLossForLongTermHealthAndWhyFollowUpCareMatters,
   },
 ];

@@ -34,6 +34,22 @@ export type BlogsProps = {
 // ✅ Fallback static data
 const fallbackBlogs: BlogItem[] = [
   {
+    title:
+      "Medical Weight Loss for Long-Term Health and Why Follow-Up Care Matters",
+    slug: "medical-weight-loss-for-long-term-health-and-why-follow-up-care-matters",
+    date: "2026-12-08",
+    image:
+      "/images/static-blogs/medical-weight-loss-for-long-term-health-follow-up-care.webp",
+    altText:
+      "Smiling female patient consulting with a doctor holding a tablet beside a measuring tape and green apple in a clinic.",
+    imageTitle: "Medical Weight Loss for Long-Term Health & Follow-Up Care",
+    imageDescription:
+      "Learn how physician-supervised medical weight loss supports long-term health and why ongoing follow-up care is essential for sustainable results.",
+    caption:
+      "Discover how ongoing medical follow-up care helps patients maintain sustainable weight loss and improve long-term health.",
+    body: "Ongoing follow-up visits use lower maintenance doses, protein targets, and lab checks to lock in weight loss. Quitting without a plan undoes months of progress.",
+  },
+  {
     title: "How to Prepare for Your Medical Weight Loss Appointment in Tampa",
     slug: "how-to-prepare-for-your-medical-weight-loss-appointment-in-tampa",
     date: "2026-11-16",
